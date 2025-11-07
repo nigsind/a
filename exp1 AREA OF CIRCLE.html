@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp01 - Calculate</title>
+</head>
+<body>
+ 
+    <h3>Exp01 - Calculate Area of Circle, Rectangle & triangle</h3>
+<script>
+
+    let len = parseFloat(prompt("Enter length: "));
+    let b = parseFloat(prompt("Enter breadth: "));
+    let ht = parseFloat(prompt("Enter height: "));
+    let r = parseFloat(prompt("Enter radius: "));
+
+    // Calculations
+    let rect_area = len*b;
+    let circle_area = 3.14*r*r;
+    let tri_area = 0.5*ht*b;
+
+    // Display values
+    document.write("Area of Reactangle is : " + rect_area + "<br>");
+    document.write("Area of Triangle is : " + tri_area + "<br>");
+    document.write("Area of Cicle is : " + circle_area + "<br>");
+
+</script>    
+
+</body>
+</html>

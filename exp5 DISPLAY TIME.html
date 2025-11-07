@@ -1,0 +1,72 @@
+<html>
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+      p {
+        text-align: center;
+        font-size: 60px;
+        margin-top: 20px;
+      }
+      h1 {
+        text-align: center;
+      }
+      hr {
+        margin: 40px 0;
+      }
+    </style>
+  </head>
+
+  <body>
+
+    <!-- ========================= -->
+    <!-- EXP 04: Countdown to Specific Date -->
+    <!-- ========================= -->
+    <h1>Exp 04: Countdown to Specific Date</h1>
+    <p id="demo"></p>
+
+    <script>
+      // 👉 Set your target date/time here (must be in the future)
+      var countDownDate = new Date("Dec 31, 2025 23:59:59").getTime();
+
+      var x = setInterval(function() {
+        var now = new Date().getTime();
+        var distance = countDownDate - now; // correct direction
+
+        var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        if (distance >= 0) {
+          document.getElementById("demo").innerHTML =
+            days + "d " + hours + "h " + minutes + "m " + seconds + "s ";
+        } else {
+          clearInterval(x);
+          document.getElementById("demo").innerHTML = "EXPIRED";
+        }
+      }, 1000);
+    </script>
+
+    <hr>
+
+    <!-- ========================= -->
+    <!-- EXP 05: Simple 10-Second Countdown -->
+    <!-- ========================= -->
+    <h1>Exp 05: JS program to create countdown timer</h1>
+    <p id="result"></p>
+
+    <script>
+      var time = 10;
+      var timer = setInterval(function() {
+        if (time >= 0) {
+          document.getElementById("result").innerHTML = time + " Seconds remaining...";
+          time--;
+        } else {
+          clearInterval(timer);
+          document.getElementById("result").innerHTML = "Time's UP!!";
+        }
+      }, 1000);
+    </script>
+
+  </body>
+</html>

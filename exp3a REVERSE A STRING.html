@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp03</title>
+</head>
+<body>
+    
+    <h2>Different string operations</h2>
+
+    <ol>
+        <li>String reversal</li>
+        <li>Replace character of string</li>
+        <li>String pallindrome or not</li>
+    </ol>
+
+
+    <script>
+
+        // 1. String reversal 
+        var str = prompt("Enter a string: ");
+        var revString = "";
+
+        // Method 1:
+        revString = str.split('').reverse().join(''); 
+
+        // Method2 :
+        // let n=str.length;
+
+        // for(let i=n-1; i>=0; i--)
+        // {
+        //     revString += str[i];
+        // }
+
+        document.write("Entered String is : " + str + "<br>");
+        document.write("Reversed String is : " + revString + "<br>");
+
+
+        // 2. Replace character of a string 
+
+        var roll ="BEETC2425A030";
+        new_roll = roll.replace('2425', '2526');
+
+        document.write("Before replacement : " + roll + "<br>");
+        document.write("After replacement : " + new_roll + "<br>");      
+        
+        
+        // 3. Check palindrome
+
+        function CheckPalindrome(str1)
+        {
+            var result="";
+
+        // method 1:
+            let revStr = str1.split('').reverse().join('');
+
+            if(str1 != revStr)
+                result += str1 + " is not a palindrome";
+            else
+                result += str1 + " is a palindrome";
+
+            
+            return result;
+
+        // Method 2:
+        // let n=str1.length;
+        // let j=0;
+        // let i= n-1;
+        // while(j<i)
+        // {
+        //     if(str1[i] != str1[j])
+        //     {
+        //         alert(str1 + " is not a palindrome");  
+        //     }
+        //     j++,i--;
+        // }
+        //  alert(str + " is a palindrome");  
+
+        }
+        
+
+        var str1 = prompt("Enter string to check palindrome: ");
+
+        document.write(CheckPalindrome(str1));
+
+    </script>
+</body>
+</html>

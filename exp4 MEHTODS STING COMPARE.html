@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp04</title>
+</head>
+<body>
+
+    <h1>JS program to compare two strings with different methods</h1>
+
+
+    <script>
+
+        str1 = prompt("Enter first string: ");
+        str2 = prompt("Enter second string: ");
+
+        // method 1: using === comparator operator
+        if(str1 === str2)
+        {
+            document.write("strings are similar from method 1" + "<br>");
+        }   
+        else
+        {
+            document.write("strings are not similar from method 1" + "<br>");
+        }
+
+        // Method 2: Using toUpperCase()
+        if(str1.toUpperCase() === str2.toUpperCase())
+        {
+            document.write("strings are similar from method 2" + "<br>");
+        }   
+        else
+        {
+            document.write("strings are not similar from method 2" + "<br>");
+        }
+
+        // Method 3: Using localCompare()
+        if((str1.localeCompare(str2))==0)
+        {
+            document.write("strings are similar from method 3" + "<br>");
+        }   
+        else
+        {
+            document.write("strings are not similar from method 3" + "<br>");
+        }
+
+        // Method 4: Regular expressions
+
+        let result = str1.match(str2);
+
+        document.writeln(result);
+        if(result== str1)
+        {
+            document.write("strings are similar from method 4" + "<br>");
+        }   
+        else
+        {
+            document.write("strings are not similar from method 4" + "<br>");
+        }        
+
+    </script>
+    
+</body>
+</html>

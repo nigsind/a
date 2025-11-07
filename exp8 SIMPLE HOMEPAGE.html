@@ -1,0 +1,38 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Home Page - Background Color Change</title>
+</head>
+<body style=" font-family:Arial;">
+  <h1>Javascript Experiment no. 8</h1>
+  <h2>Welcome to My Home Page</h2>
+  <p>Move your mouse over the boxes below or click inside the input box to change the background color!</p>
+
+  <!-- Color Boxes for onMouseOver Event -->
+  <div>
+    <button onmouseover="changeColor('lightblue')" style="background-color:lightblue; padding:10px; margin:5px;">Light Blue</button>
+    <button onmouseover="changeColor('lightgreen')" style="background-color:lightgreen; padding:10px; margin:5px;">Light Green</button>
+    <button onmouseover="changeColor('lightpink')" style="background-color:lightpink; padding:10px; margin:5px;">Light Pink</button>
+  </div>
+
+  <br><br>
+  <!-- Input box for onFocus Event -->
+  <label><b>Enter your name:</b></label>
+  <input type="text" id="nameBox" onfocus="changeColor('yellow')" placeholder="Click here..." style="padding:8px;">
+
+  <br><br>
+  <button onclick="resetColor()" style="padding:8px;">Reset Background</button>
+
+  <script>
+    // Function to change background color
+    function changeColor(color) {
+      document.bgColor = color;
+    }
+    // Function to reset background to white
+    function resetColor() {
+      document.bgColor = "white";
+    }
+  </script>
+</body>
+</html>
